@@ -1,0 +1,80 @@
+{
+  "split": "test",
+  "precision": 0.21389985304292908,
+  "recall": 0.5281672377304487,
+  "mAP50": 0.19583977876759995,
+  "mAP50-95": 0.11949522950412765,
+  "speed_ms_per_image": {
+    "preprocess": 2.08,
+    "inference": 165.18,
+    "loss": 0.0,
+    "postprocess": 22.84
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "First Quarter Moon",
+      "precision": 0.18583317516253522,
+      "recall": 0.625,
+      "mAP50": 0.19910016703105304,
+      "mAP50-95": 0.071037919594022
+    },
+    {
+      "class_id": 1,
+      "class_name": "Full Moon",
+      "precision": 0.06942987606708086,
+      "recall": 0.5,
+      "mAP50": 0.058038974852892236,
+      "mAP50-95": 0.028850294730227773
+    },
+    {
+      "class_id": 2,
+      "class_name": "New Moon",
+      "precision": 0.11797978808951978,
+      "recall": 0.4,
+      "mAP50": 0.10955073573159907,
+      "mAP50-95": 0.028275733921282242
+    },
+    {
+      "class_id": 3,
+      "class_name": "Third Quarter Moon",
+      "precision": 1.0,
+      "recall": 0.0,
+      "mAP50": 0.20505695811688385,
+      "mAP50-95": 0.14875492835957663
+    },
+    {
+      "class_id": 4,
+      "class_name": "Waning Gibbous Moon",
+      "precision": 0.07971898454406222,
+      "recall": 0.5,
+      "mAP50": 0.14302785967166823,
+      "mAP50-95": 0.09387147593103805
+    },
+    {
+      "class_id": 5,
+      "class_name": "Wanning Cresent Moon",
+      "precision": 0.07889542754562626,
+      "recall": 0.4503379018435903,
+      "mAP50": 0.0551692055601072,
+      "mAP50-95": 0.024935271040914666
+    },
+    {
+      "class_id": 6,
+      "class_name": "Waxing Cresent Moon",
+      "precision": 0.05218642124027989,
+      "recall": 0.75,
+      "mAP50": 0.5529845843484544,
+      "mAP50-95": 0.3864118544103992
+    },
+    {
+      "class_id": 7,
+      "class_name": "Waxing Gibbous Moon",
+      "precision": 0.12715515169432856,
+      "recall": 1.0,
+      "mAP50": 0.24378974482814145,
+      "mAP50-95": 0.17382435804556068
+    }
+  ],
+  "classes_without_instances": []
+}

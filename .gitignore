@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+dataset/*
+!dataset/.gitkeep
+runs/
+*.pt
+
+outputs/videos/*
+!outputs/videos/.gitkeep
+.env

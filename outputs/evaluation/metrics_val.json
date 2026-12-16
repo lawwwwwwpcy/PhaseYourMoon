@@ -1,0 +1,80 @@
+{
+  "split": "val",
+  "precision": 0.3798063851177002,
+  "recall": 0.23802041723476813,
+  "mAP50": 0.17891971424221087,
+  "mAP50-95": 0.09314245234512122,
+  "speed_ms_per_image": {
+    "preprocess": 1.93,
+    "inference": 163.47,
+    "loss": 0.0,
+    "postprocess": 22.98
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "First Quarter Moon",
+      "precision": 1.0,
+      "recall": 0.0,
+      "mAP50": 0.10597182054844764,
+      "mAP50-95": 0.03854921843860867
+    },
+    {
+      "class_id": 1,
+      "class_name": "Full Moon",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.03815666211933472,
+      "mAP50-95": 0.01435744519385498
+    },
+    {
+      "class_id": 2,
+      "class_name": "New Moon",
+      "precision": 0.3257136872838448,
+      "recall": 0.2857142857142857,
+      "mAP50": 0.16717137144261893,
+      "mAP50-95": 0.07350719405735287
+    },
+    {
+      "class_id": 3,
+      "class_name": "Third Quarter Moon",
+      "precision": 1.0,
+      "recall": 0.0,
+      "mAP50": 0.18454571693861166,
+      "mAP50-95": 0.07375330425438205
+    },
+    {
+      "class_id": 4,
+      "class_name": "Waning Gibbous Moon",
+      "precision": 0.06927176046898359,
+      "recall": 0.2,
+      "mAP50": 0.07356491632744513,
+      "mAP50-95": 0.028730977968592985
+    },
+    {
+      "class_id": 5,
+      "class_name": "Wanning Cresent Moon",
+      "precision": 0.2005861131504498,
+      "recall": 0.3517823854971929,
+      "mAP50": 0.2378231154083096,
+      "mAP50-95": 0.12456618270730982
+    },
+    {
+      "class_id": 6,
+      "class_name": "Waxing Cresent Moon",
+      "precision": 0.3362829639096507,
+      "recall": 0.6666666666666666,
+      "mAP50": 0.48550199169233244,
+      "mAP50-95": 0.3132676551677792
+    },
+    {
+      "class_id": 7,
+      "class_name": "Waxing Gibbous Moon",
+      "precision": 0.10659655612867268,
+      "recall": 0.4,
+      "mAP50": 0.13862211946058706,
+      "mAP50-95": 0.07840764097308903
+    }
+  ],
+  "classes_without_instances": []
+}

@@ -4,40 +4,40 @@
 
 | Metric | Value |
 |---|---|
-| Precision | 0.380 |
-| Recall | 0.238 |
-| mAP50 | 0.179 |
-| mAP50-95 | 0.093 |
-| Inference speed | 163.5 ms/image |
+| Precision | 0.330 |
+| Recall | 0.607 |
+| mAP50 | 0.395 |
+| mAP50-95 | 0.249 |
+| Inference speed | 57.5 ms/image |
 
 | Class | Precision | Recall | mAP50 |
 |---|---|---|---|
-| First Quarter Moon | 1.000 | 0.000 | 0.106 |
-| Full Moon | 0.000 | 0.000 | 0.038 |
-| New Moon | 0.326 | 0.286 | 0.167 |
-| Third Quarter Moon | 1.000 | 0.000 | 0.185 |
-| Waning Gibbous Moon | 0.069 | 0.200 | 0.074 |
-| Wanning Cresent Moon | 0.201 | 0.352 | 0.238 |
-| Waxing Cresent Moon | 0.336 | 0.667 | 0.486 |
-| Waxing Gibbous Moon | 0.107 | 0.400 | 0.139 |
+| First Quarter Moon | 0.229 | 0.467 | 0.352 |
+| Full Moon | 0.305 | 0.467 | 0.318 |
+| New Moon | 0.313 | 0.326 | 0.306 |
+| Third Quarter Moon | 0.366 | 0.867 | 0.514 |
+| Waning Gibbous Moon | 0.191 | 0.800 | 0.219 |
+| Wanning Cresent Moon | 0.250 | 0.533 | 0.302 |
+| Waxing Cresent Moon | 0.565 | 0.667 | 0.532 |
+| Waxing Gibbous Moon | 0.422 | 0.733 | 0.617 |
 
 ## test split
 
 | Metric | Value |
 |---|---|
-| Precision | 0.214 |
-| Recall | 0.528 |
-| mAP50 | 0.196 |
-| mAP50-95 | 0.119 |
-| Inference speed | 165.2 ms/image |
+| Precision | 0.277 |
+| Recall | 0.494 |
+| mAP50 | 0.382 |
+| mAP50-95 | 0.246 |
+| Inference speed | 55.4 ms/image |
 
 | Class | Precision | Recall | mAP50 |
 |---|---|---|---|
-| First Quarter Moon | 0.186 | 0.625 | 0.199 |
-| Full Moon | 0.069 | 0.500 | 0.058 |
-| New Moon | 0.118 | 0.400 | 0.110 |
-| Third Quarter Moon | 1.000 | 0.000 | 0.205 |
-| Waning Gibbous Moon | 0.080 | 0.500 | 0.143 |
-| Wanning Cresent Moon | 0.079 | 0.450 | 0.055 |
-| Waxing Cresent Moon | 0.052 | 0.750 | 0.553 |
-| Waxing Gibbous Moon | 0.127 | 1.000 | 0.244 |
+| First Quarter Moon | 0.288 | 0.500 | 0.452 |
+| Full Moon | 0.247 | 0.454 | 0.252 |
+| New Moon | 0.237 | 0.188 | 0.238 |
+| Third Quarter Moon | 0.223 | 0.433 | 0.456 |
+| Waning Gibbous Moon | 0.198 | 0.750 | 0.365 |
+| Wanning Cresent Moon | 0.198 | 0.250 | 0.130 |
+| Waxing Cresent Moon | 0.350 | 0.375 | 0.445 |
+| Waxing Gibbous Moon | 0.472 | 1.000 | 0.721 |

@@ -7,6 +7,7 @@ dataset/*
 !dataset/.gitkeep
 runs/
 *.pt
+!models/best.pt
 
 outputs/videos/*
 !outputs/videos/.gitkeep

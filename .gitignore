@@ -11,4 +11,5 @@ runs/
 
 outputs/videos/*
 !outputs/videos/.gitkeep
-.env
+config.bat
+node_modules
